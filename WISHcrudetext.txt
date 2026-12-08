@@ -1,0 +1,212 @@
+Wish:
+Winning intelligent system hits
+Author:
+Sulca2099
+Date:
+11/20/26-11/23/26
+-12/4/26 classified as a AI framesork see MOE
+-This is low confidential open and free
+This paper is CC-BY-SA
+-This requires Research and terms from more confidential Architectures
+-A friendly robotic HIVEMIND
+-Anarchy is all you need
+-shelved and open, though not completely shelved
+-Similar to Geoffrey Hinton's MOE in hindsight distinct differences are available 12/7/26
+Wish architecture theory architecture general 1)
+-OVERVIEW-
+This system has thousands of sub systems that share information and theories, their goal is to
+deduct the theories and defend their theories by disproving the theories to a judging bot or
+coded logic when they win, they get to be in the interface bot and send their forward output to
+the input of the interface bot which would have a moe layer system. This will include moe for the
+smaller systems and intelligent pruning. The systems will have node based architecture[*]
+somewhat for layers not connections.
+-DEEP ARCHITECTURE COLLECTION AND ABSTRACTION-
+RABBIT HOLE TEXT TO MEANING
+The main text will be embedded using continuous vector embeddings rabbit holes bots will read
+it and splice it for the main meaning in output continuous vectors[1] all the rabbit hole bots will
+out put their abstraction in a database called ALICE, this database will contain all the vectors
+made by the rabbit hole bots. A category will be voted by worker judge bots. Smaller output
+meaning vector text will be rewarded more than larger ones if the theory is voted and works.
+LIVE AND TRAIN
+Hundreds of smaller [worker] bots will read the database, commit changes that will be reviewed
+and voted by the crowd (Could be in QVK (From/to) form to weigh certain vectors), heavier
+weighing of voting will be for bots that have more experience in the top predicted subject
+category. The bot also dies if it makes little to no contribution or loses its health points. (This
+1
+voting can happen sequentially through ALICE or non sequentially or both for a sequential and
+non sequential state)
+A bot with a natural talent in the subject will have more health points
+H=health
+if the contributions are reject it remove health points,
+if the contributions are accepted it adds health points,
+every second tick amount of health points is removed
+If the bot runs out of health points than it hopes into training mode [individual based
+architectures]
+INDIVIDUAL BASE ARCHITECTURES
+natural talent and expertise will be vectors.[C]
+These bots will be based on LSTMS, to conserve speed, attention will not be used. They will
+have swappable node based layer architectures[*]. If a theory or rabbit hole is voted to be
+deleted from ALICE, the bot that has created that will be punished using reinforcement learning
+and loses health points. The health points will be an inputted scalar and the reinforcement
+learning will be based on that a bit. The topic will be a vector input.
+TRAINING
+If the session goes well after that the decision and bots are voted, the bot will be trained using
+bbpt to match the bots that won, the learning rate will be based on the natural talent of the bot,
+low natural talent means the bot will not learn much from that session. The natural talent is
+calculated when the bot was created and its early scores in the theory making process. While a
+bot is in its infancy it will be able to calculate things in a second private “preschool” session.
+Which perfectly mirrors this main architecture, except that the bot will not be voted and cannot
+physically make any contribution; these bots will not be considered.
+Bots should be deactivated to make bots not rely on other bots all the time and similar to
+dropout deactivated weights or input and adds more noise, noise can be added to alice bob and
+eve for the same purpose.
+SOLUTION
+The bots will be able to contribute to a BOB database in the sparse vector form similar to Alice,
+this will contain the information and data.
+TALKING
+The bots will cite and score the vectors in ALICE similar to QVK (From/To in FWP),
+A text generation bot will generate text based on BOB VECTOR. The predicted output vectors
+would be added to ALICE and the bots can vote it off and delete those vectors, deleting the
+words outputted too.
+HOW TO TRAIN
+Get a text corpus and split it for the topic, type in the relationships in percentages, for meanings
+if they’re related
+2
+When a training measure the meaning vector and compare it to the meaning vector of another
+spliced corpus that is related in meaning, use Reinforcement learning to nudge the bots to
+generate a meaning vector similar in the relationship to the training data.
+GRAMMER
+a grammar rnn/LSTM (CNN if you want a large model and don’t care about scalability) will read
+the generated text and output a scalar of the graded grammar[*1]
+If the model reaches a fixed value of generated text and the grammar value is low, the model
+will be forbidden to generate any more text, the bptt/reinforcement will change based on the
+required values and loss will be lower (punishing). Once the grammar value has hit the
+requirements, the model can continue generation). When the grammar score is low, the model
+will rerun itself through the context length by starting from the first word, if the predicted next
+word is equal to the real next word that was generated by the model before the grammar rating,
+that token is kept, if not, it is changed to the new token. If the model regenerated a token it just
+replaced, the regenerated token will reappear right there and not replace any future token. The
+GRAMMER bot if showing a low score will only be able to use the low score for a little bit, to
+prevent code, or abstract data from being flagged, the grammar will be MOE for the subject.
+ALICE
+Alice has two databases
+Meaning (intention, data etc…, what is voted by bots and rabbit hole bots)
+Context (Previous words, regular data, what is taken and read by rabbit hole bots)
+BOB
+A single vector that is voted by all the worker translator bots, this vector represents the word
+which the text generation bot can translate into the universal token vectors
+WORKER TRANSLATOR BOT
+Reads the database in alice (Similar expert based systems as regular worker bots) and votes for
+bob vectors.
+ALICE CONTEXT
+The Context database is held separate and blocks of words are with the context voted for them
+when ever the context shifts, the entry is complete, and the text is entered into the database
+with the context stamped on it, this allows the the worker and rabbit hole bots to prioritize text
+with similar context as the current context and read that only, though if the punishments and
+average of all the health drops low (by the grammar checker or trainer), the other segments will
+be allowed to be read with different contexts, if this allows the bot the swarm to make the correct
+answer, the context stamp of this will be changed the currency context (note this may make a
+problem with stable contexts, because the context keeps shifting and Champaign because of
+the behavior, another way is to punish the judge bots and make the context similar to that
+instance or make the judge worker bot categorize future contexts similar to the one right now to
+the average between this context and the other working context.)
+3
+READER BOTS
+a large database that has been converted to the continuous vectors and precomputed will be
+skimmed in the important subject like areas, the skimming bots will take sections that seem
+necessary to Alice and the sections will be refined by the rabbit hole bots, any text already
+explored will be excluded. Parts that have been used a lot (their subject vector is continuously
+calculated based on successes) in the subject will be prioritized, theoretically all text could be
+read because the required vector distance for the text decreases the longer it takes.
+IMAGES AND OTHER DATA
+A CNN could convert images into a series of vectors in Alice.
+RUNNING ON MANY CORES
+The different bots (Anns) could be run on different cores, you can set a time limit for how long
+The Who system could be reasoning before the text generation ANN is used. This would allow
+constant time and generation.
+CALCULATING THE SUBJECT VECTOR USING ACTIVATED WORKER BOTS
+you can add the vectors of all the activated alive worker bots and weigh average based on the
+health. This will allow continuous subject changing weight based on health points.
+VOTING
+Voting is by doing a consensus on all living bots, averaging their vectors and weighing based on
+the bots' expertise, similarity and possibly health points. The bots output also a scalar in their
+vector, this scalar determines whether the data should be deleted or kept (it can only apply to
+the meaning database in ALICE, conditionally the ALICE context database)
+HEALTH POINTS
+As said earlier, the health point system determines the bots worthiness for the task, if the bot
+make a contribution, and this make the model hallucinate fails, all bots loose health points that
+are in the majority of the vote or voted the most weight, in training, the bots who are making
+contributions similar to the real answer are rewarded, the subject vector of the text is shifted a
+bit to those winning bots in real running (in training, the vector is the vector) the worker judge
+bots are punished for outputting and voting the wrong vector and (worker judge bots behavior
+and natural ability system/pruning is similar to the regular worker bots and reader bots, however
+the worker judge bot are selected based of the average vectors of the entire swarm for their
+expertise vectors to see if that is a good subject vector, this will allow it to handle certain
+conditions), the worker judge that outputted a vector (during running, not training, if training the
+judge worker bots are trained to copy the determined text subject vector)
+WORKER JUDGE BOT
+This bot predicts the subject vector, though can be replaced by just getting the average
+expertise vectors of all the bots and treat that as the subject, though a worker judge bot would
+be much better, the worker judge bot can read ALICE and is inputted the subject vector and
+health points. A worker judges a bot whose expertise vector is changed to the subject vector it
+4
+votes, so if it votes wrong, then it is removed to preschool and it is where it learns and its vector
+changes so the bot can be retrained. If the subject vector is good, then the worker judge bot is
+rewarded and the expertise vector becomes more like the real subject vector that way even
+more.
+READER BOT
+This bot acts like a general communicator of its subject in text. When writer (a reader bot
+variant) bot scans through text (ALICE OR EVE) it is not expert at, it calls a expert reader bot in
+that text subject, the writer bot creates a vector (or series of vectors) for the reader bot, the
+reader bot uses reads through that text, the vector/(series of vectors) given to the reader bot
+tells the reader bot what the writer bot wants (the vector between reader and writer bot are
+universal), the reader bot gives a vector/(Series of vectors) to the writer bot and the writer bot
+returns the vectors to ALICE meaning database to be digested by the other bots (making
+specific vocabulary and style the certain bot can interpret which allows them to understand the
+concept.
+TEXT GENERATION BOT
+Using the consensus from BOB, the text generation bot outputs tokens.
+HOW TO TRAIN AND BLAME
+The back propagation signal travels from the text generation bot, to the worker translator bots,
+(the weighing is based how much power each bot got to vote) which travels through the vectors
+(this uses bptt to determine the time stamp and which vector the worker translator bots were on)
+which the signal travels to the worker bots using the voting weight to find the contribution of
+each worker bot, the larger the change was, the more health is lost. Remember that the
+preschool system is the same as this system and uses the same techniques, but it's more like
+how a dolphin has half of the brain asleep, and half awake, the preschool system is the asleep
+part.
+VOTING AND BACKPROPERGATION
+Instead of having weights shrink infinitely based on the voting power, there will be a limit on how
+low a signal can get from the voting blame
+LSTM upgrades
+Rejection gate, if the input vector doesn’t match the information the lstm is supposed to know, it
+can skip that data or suppress parts of the input layer to only stream valuable parts of the
+embedding, and you can make sure lstms are only to parts of alice subject divisions it is expert
+or has talent in. Unlike the input gate, you can place this anywhere to make it reject data for any
+layer.
+Attention and Non attention
+You could have full models digest a full Alice entry one at a time to calculate/vote the bob
+vectors, for attention this would be placing all embeddings and running it in attention for worker
+5
+translator bots, non attention just means that you stream the embeddings inside, this would be
+fixed and you may have to merge LSTMs with attention or not use attention to make it memorize
+previous ALICE instances and memorize the vectors (but this would be arguably diminishing
+returns, like Apple releasing more expensive hardware with just a bit more battery life), you can
+keep the rejection gating after 1 or 2 layers or have a multiple layers, with the a stop layer
+before the other half that has an extra dimension to determine whether this should be rejected,
+multiplying the next layer dimension without that dimension (narrowly avoiding an incompatible
+size, and bad with more than 2 dimensions. I haven’t read LSTMs, but that’s what I would do if I
+wanted a gated model.
+CLARIFICATION
+the preschool deactivates some of the non relevant low scoring point bots relative what it is
+currently teaching or simulating (from past recorded experiences)
+[*1](in early training, this vector will be how close the model is to the real text, this will not need
+a Ann, it will compare it just to the text) the required similarity is low during training and gets
+higher each time.
+-Citations and facts-
+[*] ANSCII-ANAKE confidential
+[1] Colbert & Weston 2008 - word2vec 2013
+(This architecture is not official and will be looked at more)
+[C] Colton Leigh recommended multiple expressions contributing/inspiring vector based skills/
+natural talent.
+6
